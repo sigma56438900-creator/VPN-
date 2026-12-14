@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+  <title id="title">MyVPN — интерфейс Android-приложения</title>
+  <desc id="desc">Макет главного экрана MyVPN в тёмной фиолетовой теме. Это только дизайн интерфейса, не рабочее VPN-приложение.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100b2d"/><stop offset="1" stop-color="#080d24"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#5b21b6"/></linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8b4fe"/><stop offset=".5" stop-color="#9333ea"/><stop offset="1" stop-color="#4f46e5"/></linearGradient>
+  </defs>
+  <rect width="390" height="844" rx="34" fill="url(#bg)"/>
+  <text x="26" y="34" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">9:41</text>
+  <text x="316" y="34" fill="#fff" font-family="Arial,sans-serif" font-size="13">●  ▰  100%</text>
+  <path d="M25 72h25M25 80h25M25 88h25" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="78" y="88" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="700">MyVPN</text>
+  <circle cx="350" cy="79" r="15" fill="#21164a"/><path d="M350 70v18m-9-9h18" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round"/>
+  <rect x="20" y="118" width="350" height="88" rx="20" fill="#21184b"/>
+  <circle cx="61" cy="162" r="24" fill="#37216d"/><path d="M49 162h24M61 150v24" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <text x="98" y="153" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Proton VPN</text>
+  <text x="98" y="178" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="13">Провайдер подключения</text>
+  <circle cx="342" cy="147" r="6" fill="#fbbf24"/>
+  <text x="195" y="244" text-anchor="middle" fill="#a78bfa" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ЗАЩИЩЁННОЕ СОЕДИНЕНИЕ</text>
+  <circle cx="195" cy="367" r="101" fill="#24104f" opacity=".65"/>
+  <circle cx="195" cy="367" r="82" fill="none" stroke="#48218a" stroke-width="3"/>
+  <circle cx="195" cy="367" r="72" fill="none" stroke="url(#ring)" stroke-width="7"/>
+  <circle cx="195" cy="367" r="58" fill="#1a1241"/>
+  <path d="M195 331v39m-20-20a20 20 0 1 0 40 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <text x="195" y="478" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="23" font-weight="700">Не подключено</text>
+  <text x="195" y="503" text-anchor="middle" fill="#aaa0d1" font-family="Arial,sans-serif" font-size="13">Выберите сервер, чтобы начать</text>
+  <rect x="20" y="536" width="350" height="112" rx="18" fill="#21184b"/>
+  <circle cx="53" cy="575" r="16" fill="#38246c"/><path d="M43 575h20M53 565v20" stroke="#c4b5fd" stroke-width="2"/>
+  <text x="82" y="570" fill="#b9addd" font-family="Arial,sans-serif" font-size="12">Страна сервера</text>
+  <text x="82" y="593" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700">Автоматический выбор</text>
+  <path d="m335 574 8 8-8 8" fill="none" stroke="#c4b5fd" stroke-width="2"/>
+  <path d="M38 615h314" stroke="#45336f"/>
+  <text x="42" y="636" fill="#b9addd" font-family="Arial,sans-serif" font-size="12">Статус</text>
+  <text x="105" y="636" fill="#fbbf24" font-family="Arial,sans-serif" font-size="12">Ожидание подключения</text>
+  <rect x="20" y="670" width="350" height="58" rx="29" fill="url(#purple)"/>
+  <text x="195" y="706" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">ПОДКЛЮЧИТЬСЯ</text>
+  <path d="M20 758h350" stroke="#2b2050"/>
+  <text x="78" y="791" text-anchor="middle" fill="#c084fc" font-family="Arial,sans-serif" font-size="12">Главная</text>
+  <text x="195" y="791" text-anchor="middle" fill="#958bb9" font-family="Arial,sans-serif" font-size="12">Статистика</text>
+  <text x="312" y="791" text-anchor="middle" fill="#958bb9" font-family="Arial,sans-serif" font-size="12">О приложении</text>
+  <text x="195" y="824" text-anchor="middle" fill="#71678f" font-family="Arial,sans-serif" font-size="9">ДИЗАЙН-МАКЕТ • НЕ РАБОЧЕЕ VPN-ПОДКЛЮЧЕНИЕ</text>
+</svg>
